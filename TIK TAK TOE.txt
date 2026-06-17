@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+.ROW{
+  DISPLAY: FLEX;
+}
+.BOX {
+  background-color: SOLID BLUE;
+  width: 20px;
+   HEIGHT: 20px;
+  border: 2px SOLID BLACK;
+  padding: 20px;
+  margin: 10px;
+}
+</style>
+</head>
+<body>
+
+<DIV CLASS = "ROW">
+    <DIV CLASS ="BOX"></DIV>
+    <DIV CLASS ="BOX"></DIV>
+    <DIV CLASS ="BOX"></DIV>
+</DIV>    
+    <DIV CLASS = "ROW">
+    <DIV CLASS ="BOX"></DIV>
+    <DIV CLASS ="BOX"></DIV>
+    <DIV CLASS ="BOX"></DIV>
+</DIV>    
+    <DIV CLASS = "ROW">
+    <DIV CLASS ="BOX"></DIV>
+    <DIV CLASS ="BOX"></DIV>
+    <DIV CLASS ="BOX"></DIV>
+
+
+</body>
+</html>
+
+
